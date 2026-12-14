@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb1e5736b141ba948a697b70e91ad0aa, type: 3}
+  m_Name: PowerUpSpawner
+  m_EditorClassIdentifier: 
+  spwnThreshold: 0
+  powerUp:
+  - {fileID: 4547703694784171478, guid: 44ce5ef1030fbff4699b75bc463d0e88, type: 3}
+  - {fileID: 2958760263129780966, guid: cc3f2d8660bd7d549b42f664be0d170e, type: 3}
+  - {fileID: 1522819109373248478, guid: 54a952f84fc7de545b537e41c80d1c50, type: 3}
